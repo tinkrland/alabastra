@@ -1,7 +1,7 @@
 # alabastra ☆.ᐟ
 
 > username: @tinkrland aka @anne on the slack (she/her) <br>
-> here's the printer's [github repository](https://tinkrland/alabastra) and the main [infill page](https://infill.hackclub.com/printers/alabastra/) <br>
+> here's the printer's [github repository](https://github.com/tinkrland/alabastra) and the main [infill page](https://infill.hackclub.com/printers/alabastra/) <br>
 > total time spent on this till date: 81 hours
 - [X] i currently / will have access to a 3d printer before 21st march (bambu a1 mini)
 
@@ -70,7 +70,7 @@ worked on the readme/journal log for my printer :3 made a list of future modific
 
 
 ## final results
-![alt text](<alabastra v3 v3.png>)
+![alt text](../cad/alabastra-v3.png)
 cad link - [here](https://a360.co/4czRthb)
 <br><br>
 alabastra's direct drive, high-temp hotend setup makes it great for fun filaments:

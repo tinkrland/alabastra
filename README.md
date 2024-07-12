@@ -31,3 +31,12 @@ alabastra's direct drive, high-temp hotend setup makes it great for fun filament
 - matte/fiber-filled filaments (pla, petg, etc.) <br>
 
 it allows reliable extrusion of filaments without clogging or excessive stringing. plus with input shaping and linear rails, the printer minimizes ghosting and ringing resulting in cleaner ripple-free detailing and polished finishes.
+
+## structure
+- `cad/` — the parametric step file and a render of the assembly
+- `firmware/` — klipper configuration
+- `journal/` — the build log, plus notes on the design and repo decisions
+- `research/` — filament research, under `materials/`
+
+## license
+source-available under the [Functional Source License 1.1](LICENSE) (FSL-1.1-MIT). use, modify and share it for any non-competing purpose; each version converts to the MIT license two years after it is released.
