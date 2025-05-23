@@ -40,3 +40,5 @@ it allows reliable extrusion of filaments without clogging or excessive stringin
 
 ## license
 source-available under the [Functional Source License 1.1](LICENSE) (FSL-1.1-MIT). use, modify and share it for any non-competing purpose; each version converts to the MIT license two years after it is released.
+
+alabastra is the first in the collection of *the craftable machines*
